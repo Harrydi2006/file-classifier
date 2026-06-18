@@ -37,14 +37,14 @@ inflate64==1.0.1
 multivolumefile==0.2.3
 
 # 其他依赖
-lxml==5.3.1
+lxml==6.1.0
 texttable==1.7.0
 websockets==14.2
 srt==3.5.3
 windnd>=1.0.3
 
 # 其他依赖
-lxml==5.3.1
+lxml==6.1.0
 texttable==1.7.0
 websockets==14.2
 srt==3.5.3
